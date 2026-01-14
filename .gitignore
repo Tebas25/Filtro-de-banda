@@ -1,0 +1,21 @@
+# --- Imágenes y Reportes Visuales ---
+# Ignora todas las gráficas generadas (individuales y el histograma completo)
+*.png
+
+# --- Archivos de Datos y Resultados ---
+# Ignora el reporte final y los archivos de datos limpios intermedios
+REPORTE_FINAL_VLC.csv
+datos_limpios.csv
+
+# Opcional: Si quieres ignorar cualquier otro CSV que no sea tu data original
+# Puedes usar esta regla que ignora todo y luego 'des-ignora' tus capturas
+# *.csv
+# !pico_captura*.csv
+# !data/pico_captura*.csv
+
+# --- Archivos de Sistema y Python ---
+__pycache__/
+.venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
